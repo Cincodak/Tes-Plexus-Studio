@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c4986301c560be479f123e0f6b7afee, type: 3}
+  m_Name: Lightning Bolt
+  m_EditorClassIdentifier: 
+  _label: Lightning Bolt
+  _animationCasting: {fileID: 0}
+  _cooldown: 4
+  _castingTimer: 1
+  _travelDistance: 5
+  _speedTravel: 8
+  _effects:
+  - rid: 3514413480948531204
+  - rid: 3514413480948531205
+  references:
+    version: 2
+    RefIds:
+    - rid: 3514413480948531204
+      type: {class: DamageEffect, ns: , asm: Assembly-CSharp}
+      data:
+        _amount: 15
+    - rid: 3514413480948531205
+      type: {class: KnockBackEffect, ns: , asm: Assembly-CSharp}
+      data:
+        _force: 1
